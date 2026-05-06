@@ -47,7 +47,7 @@ fastdelivery/
 ```bash
 cd backend
 npm install
-cp .env.example .env   # налаштуй MONGODB_URI та JWT_SECRET
+cp .env.example .env   
 npm run dev            # сервер на http://localhost:5000
 ```
 
@@ -84,7 +84,7 @@ npm run dev            # клієнт на http://localhost:5173
 
 ---
 
-## 📌 Наступні кроки (для курсової)
+## 📌 Наступні кроки 
 
 - [ ] Панель адміністратора (керування меню та замовленнями)
 - [ ] Система статусів замовлень (accepted → preparing → on the way → delivered)
